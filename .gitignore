@@ -1,0 +1,8 @@
+.env
+.vscode/PythonImportHelper-v2-Completion.json
+__pycache__/
+analyzers/__pycache__/
+enrichers/__pycache__/
+extractors/__pycache__/
+reports/__pycache__/
+output/
